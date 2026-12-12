@@ -50,7 +50,7 @@
         {
           "type": "git",
           "url": "https://github.com/archisman-panigrahi/wombat.git",
-          "commit": "9272cf1193dbebcb21314829df62644e246e2c3b"
+          "commit": "a8edd1d03a3bd035a96f21ecb552903f50acd825"
         },
 
         "cargo-sources.json",
